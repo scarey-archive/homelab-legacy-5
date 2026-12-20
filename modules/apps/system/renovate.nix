@@ -20,9 +20,10 @@
         values = {
           renovate.config = ''
             {
-              "platform": "forgejo",
-              "endpoint": "https://scarey.dev",
-              "autodiscover": true,
+              "platform": "github",
+              "repositories": [
+                "scareyo/homelab"
+              ],
               "allowedCommands": [
                 "nix"
               ]
@@ -39,8 +40,7 @@
       };
 
       templates.externalSecret.renovate.secrets = {
-        RENOVATE_TOKEN.key = "/renovate/FORGEJO_TOKEN";
-        RENOVATE_GITHUB_COM_TOKEN.key = "/renovate/GITHUB_TOKEN";
+        RENOVATE_TOKEN.key = "/renovate/GITHUB_TOKEN";
       };
     };
   };

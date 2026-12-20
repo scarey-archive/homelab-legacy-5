@@ -2,9 +2,10 @@ apiVersion: v1
 data:
   config.json: |-
     {
-      "platform": "forgejo",
-      "endpoint": "https://scarey.dev",
-      "autodiscover": true,
+      "platform": "github",
+      "repositories": [
+        "scareyo/homelab"
+      ],
       "allowedCommands": [
         "nix"
       ]
